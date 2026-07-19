@@ -29,4 +29,4 @@ The songs name will appear below the music button a few examples would be
 
 Motivator, rock over london, pong theme or 8 bit pong style
 
-[Motivator](Motivator.mp3)
+[Motivator download](https://github.com/cav2012avfc/Cavco-wiki/blob/main/Motivator.mp3)
