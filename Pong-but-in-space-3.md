@@ -30,3 +30,20 @@ The songs name will appear below the music button a few examples would be
 Motivator, rock over london, pong theme or 8 bit pong style
 
 [Motivator download](https://github.com/cav2012avfc/Cavco-wiki/blob/main/Motivator.mp3)
+
+
+***
+
+Code and secrets
+
+Hidden within pong but in space 3 is a log of how many time the user cavco has tested the game
+
+Also hidden within the code is hidden features that have not been documented like the test number
+
+Also here's a fact although the code seems entirely new it uses code from the original pong but in space fir movement
+
+There is also Christmas and Easter assets in the game
+
+
+***
+
