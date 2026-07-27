@@ -45,5 +45,17 @@ Also here's a fact although the code seems entirely new it uses code from the or
 There is also Christmas and Easter assets in the game
 
 
+
 ***
 
+Bonuses
+
+Bonuses are usually events that are auto selected on dates or months eg December
+
+December has a bounus as it's near Christmas time so you get +500 points for playing the game
+
+Full list of dates/months (in no order) :
+
+June (pride)
+December (Christmas)
+September (cavcos owners birthday month)
