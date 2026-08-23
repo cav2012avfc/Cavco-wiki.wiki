@@ -1,4 +1,4 @@
-_**pomg but in space 3**_
+# _**pong but in space 3**_
 
 A game by cavco on scratch.
 
@@ -7,7 +7,7 @@ Game link: https://scratch.mit.edu/projects/1314948376/
 
 ![alt](https://uploads.scratch.mit.edu/get_image/project/1314948376_250x250.png)
 ***
-**_how to play_**
+# **_how to play_**
 
 Press start button on screen 
 
@@ -19,7 +19,7 @@ Move cursor or finger across the screen based on the device you play
 
 
 ***
-The music and music button
+# The music and music button
 
 There are two different ways you will hear music in the game
 
@@ -34,7 +34,7 @@ Motivator, rock over london, pong theme or 8 bit pong style
 
 ***
 
-Code and secrets
+# Code and secrets
 
 Hidden within pong but in space 3 is a log of how many time the user cavco has tested the game
 
@@ -48,7 +48,7 @@ There is also Christmas and Easter assets in the game
 
 ***
 
-Bonuses
+# Bonuses
 
 Bonuses are usually events that are auto selected on dates or months eg December
 
