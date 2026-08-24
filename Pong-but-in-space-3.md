@@ -19,11 +19,7 @@ Move cursor or finger across the screen based on the device you play
 
 
 ***
-# The music and music button
-
-There are two different ways you will hear music in the game
-
-By defult you will have the main music or you press the button on the lower left of the screen
+# music
 
 The songs name will appear below the music button a few examples would be 
 
@@ -59,3 +55,17 @@ Full list of dates/months (in no order) :
 June (pride)
 December (Christmas)
 September (cavcos owners birthday month)
+
+# admin pannle
+
+The admin pannle replaced the music button in version 1.3.6 and is given out to very few people
+
+## admin codes
+
+Points : (wip)
+
+Timer : adds +1 to the timer (does not affect game play)
+
+Stuck : increases how long the timer last by increasing the how long the seconds are
+
+Admin : changes  music to display admin
