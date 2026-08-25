@@ -3,7 +3,7 @@
 As a note from version 1.4.0 and below won't have a date on them as they pre date this article
 
 
-## v.1.4.1.og
+## v.1.4.1.og  25/8/2026
 
 With this update the game will have a chance to be the original pong but in space game 
 
@@ -18,6 +18,12 @@ Wip button will be the new mode selection
 Changed mode selector to time limit select
 
 Add og assets
+
+Added mode below timer
+
+In the new mode points are worth 1 instead of 5 or th3 months bonuses 
+
+
 
 
 
