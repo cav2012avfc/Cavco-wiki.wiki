@@ -11,6 +11,6 @@ You can find specific wiki pages here
 
 This is the cavco profiles on scratch links
 
-[Cavco](url)
+[Cavco](https://scratch.mit.edu/users/cavco/)
 
-[Chavalda](url)
+[Chavalda](https://scratch.mit.edu/users/chavalda/)
