@@ -2,7 +2,7 @@
 
 The second installation of the pong but in space series this time with a twist.
 
-[Game link](https://scratch.mit.edu/projects/1327408523/)
+[Game link](https://scratch.mit.edu/projects/1314944510/)
 
 [Offline download](https://github.com/cav2012avfc/Cavco/blob/main/Pong%20but%20in%20space%202%20reboot.html)
 
