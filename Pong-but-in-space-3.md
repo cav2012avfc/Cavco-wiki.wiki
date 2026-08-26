@@ -69,3 +69,5 @@ Timer : adds +1 to the timer (does not affect game play)
 Stuck : increases how long the timer last by increasing the how long the seconds are
 
 Admin : changes  music to display admin
+
+# modes and timer
