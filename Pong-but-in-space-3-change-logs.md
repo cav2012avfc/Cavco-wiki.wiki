@@ -1,4 +1,6 @@
-# This shows all updates for pong but in space 3 
+# This shows all updates for pong but in space 3
+
+![alt](https://uploads.scratch.mit.edu/get_image/project/1314948376_150x150.png)
 
 As a note from version 1.4.0 and below won't have a date on them as they pre date this article
 
