@@ -71,3 +71,22 @@ Stuck : increases how long the timer last by increasing the how long the seconds
 Admin : changes  music to display admin
 
 # modes and timer
+
+The modes are simple 
+
+Pong but in space original
+
+Pong but in space 3
+
+The timers are just as simple
+
+Timed and +120(240)
+
+The +120 is just simple terms for the standard timer +120
+
+## how the modes work
+
+Pong but on space original transforms the game into the original pong Including the point change to what they are in the original game 1 point for each hit and also 1 paddle instead of 2 but in space but it still keeps pong but in space 3s music and other aspects
+
+Pong but in space 3 does nothing it basically leaves the game the same 
+
