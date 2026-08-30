@@ -78,6 +78,8 @@ Pong but in space original
 
 Pong but in space 3
 
+Ai vs human/player
+
 The timers are just as simple
 
 Timed and +120(240)
@@ -89,4 +91,6 @@ The +120 is just simple terms for the standard timer +120
 Pong but on space original transforms the game into the original pong Including the point change to what they are in the original game 1 point for each hit and also 1 paddle instead of 2 but in space but it still keeps pong but in space 3s music and other aspects
 
 Pong but in space 3 does nothing it basically leaves the game the same 
+
+Ai vs human/player is where the game plays it self and your against the game itself the ai gets no points only you do and this mode should not be played as it breaks the game
 
