@@ -5,6 +5,10 @@
 As a note from version 1.4.0 and below won't have a date on them as they pre date this article
 
 
+## V.1.4.3 1/9/2026
+
+Fixed major bugs from the previous update 
+
 ## v.1.4.1.og  25/8/2026
 
 With this update the game will have a chance to be the original pong but in space game 
