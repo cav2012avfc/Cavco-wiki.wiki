@@ -94,3 +94,7 @@ Pong but in space 3 does nothing it basically leaves the game the same
 
 Ai vs human/player is where the game plays it self and your against the game itself the ai gets no points
 
+# bug reporters
+
+[evanproskiier](https://scratch.mit.edu/users/evanproskiier/)
+![alt](https://uploads.scratch.mit.edu/get_image/user/156627848_60x60.png)
