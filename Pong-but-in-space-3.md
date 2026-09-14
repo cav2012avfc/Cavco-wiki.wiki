@@ -92,9 +92,5 @@ Pong but on space original transforms the game into the original pong Including 
 
 Pong but in space 3 does nothing it basically leaves the game the same 
 
-Ai vs human/player is where the game plays it self and your against the game itself the ai gets no points
+Ai vs human/player is where the game plays it self and your against the game itself the ai gets no points only you do and this mode should not be played as it breaks the game
 
-# bug reporters
-
-[evanproskiier](https://scratch.mit.edu/users/evanproskiier/)
-![alt](https://uploads.scratch.mit.edu/get_image/user/156627848_60x60.png)
