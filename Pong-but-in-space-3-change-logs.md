@@ -4,6 +4,22 @@
 
 As a note from version 1.4.0 and below won't have a date on them as they pre date this article
 
+## V.1.5.0 8.10.26
+
+The first October update
+
+Features and revisits an old idea under the name ai vs human hard try it out I'm the modes select
+
+## V.1.4.bye CodersOfficials 19.9.26
+
+CodersOfficials has now left scratch and in memory I have updated his credits slide to thank him for what he has done and subsequently the 
+
+wiki pages that features coder on the cavco wiki have been updated 
+
+## V.1.4.3 1/9/2026
+
+Fixed major bugs from the previous update
+
 
 ## V.1.4.3 1/9/2026
 
