@@ -4,6 +4,14 @@
 
 As a note from version 1.4.0 and below won't have a date on them as they pre date this article
 
+## v.1.6.0 15.11.26
+
+Gl!t#hed
+
+R@nd0m enc○unters are h€re 
+
+The ## has dis@p€r$
+
 ## V.1.5.0 8.10.26
 
 The first October update
