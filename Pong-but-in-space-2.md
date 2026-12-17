@@ -21,3 +21,5 @@ The music is 8 bit pong and more
 # Code and secrets
 
 The games code used similar code to pong but I space 1 but was rebuilt from the ground up
+
+The game has a new update under our other github repository that has a beta build for the last update that is active
