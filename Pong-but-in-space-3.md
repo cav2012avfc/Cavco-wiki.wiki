@@ -94,3 +94,12 @@ Pong but in space 3 does nothing it basically leaves the game the same
 
 Ai vs human/player is where the game plays it self and your against the game itself the ai gets no points only you do and this mode should not be played as it breaks the game
 
+# random events
+
+Random events are occasional events that affect your game.
+
+## glited event
+
+This random event is the place where bugs are the focus
+
+It removes or affects the main menu
