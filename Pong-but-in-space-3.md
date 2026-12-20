@@ -2,8 +2,9 @@
 
 A game by cavco on scratch.
 
-Game link: https://scratch.mit.edu/projects/1314948376/
+[Game link](https://scratch.mit.edu/projects/1314948376/)
 
+[Offline download](https://github.com/cav2012avfc/Cavco/blob/main/Pong%20but%20in%20space%203%20github%20editions.html)
 
 ![alt](https://uploads.scratch.mit.edu/get_image/project/1314948376_250x250.png)
 ***
